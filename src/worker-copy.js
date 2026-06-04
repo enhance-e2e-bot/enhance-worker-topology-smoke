@@ -1,7 +1,6 @@
 export const workerCopy = {
-  version: "initial",
-  moduleText: "module worker initial result",
-  sharedText: "shared worker initial result",
-  blobText: "blob worker initial result"
+  version: "hmr",
+  moduleText: "module worker hmr result",
+  sharedText: "shared worker hmr result",
+  blobText: "blob worker hmr result"
 };
-
