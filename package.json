@@ -1,0 +1,13 @@
+{
+  "name": "enhance-worker-topology-smoke",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4473 --strictPort",
+    "backend": "bun backend.js",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^8.0.16"
+  }
+}
