@@ -1,7 +1,7 @@
 import { connectDashboard } from "./cdp-utils.mjs";
 
-const projectPath = "/tmp/enhance-worker-topology-smoke";
-const canonicalProjectPath = "/private/tmp/enhance-worker-topology-smoke";
+const projectPath = "/Users/haziqnordin/Development/enhance-adversarial-smoke-fixtures/enhance-worker-topology-smoke";
+const canonicalProjectPath = "/Users/haziqnordin/Development/enhance-adversarial-smoke-fixtures/enhance-worker-topology-smoke";
 const devServerUrl = "http://localhost:4473";
 
 const dashboard = await connectDashboard();
